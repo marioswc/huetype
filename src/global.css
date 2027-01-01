@@ -38,6 +38,6 @@
   h5,
   h6 {
     font-family: var(--font-display);
-    color: var (--color-text);
+    color: var(--color-text);
   }
 }
