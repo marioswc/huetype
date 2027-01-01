@@ -7,7 +7,7 @@ function Header() {
         <div className="flex items-center gap-1.5">
           <img
             src={LogoHueType}
-            alt=""
+            alt="Logo HueType"
             aria-hidden="true"
             width={32}
             height={32}
